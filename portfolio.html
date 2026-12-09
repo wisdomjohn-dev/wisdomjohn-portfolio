@@ -1,0 +1,544 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Wisdom John | Developer Portfolio</title>
+
+<style>
+
+/* GENERAL SETTINGS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #101010;
+    color: white;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+:root {
+    --gold: #d4af37;
+    --black: #101010;
+    --card: #1b1b1b;
+}
+
+/* NAVIGATION */
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 18px 10px;
+    background: #191919;
+    border-bottom: 1px solid var(--gold);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav a {
+    color: var(--gold);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: white;
+}
+
+/* SECTIONS */
+
+section {
+    padding: 65px 20px;
+    max-width: 1100px;
+    margin: auto;
+    text-align: center;
+}
+
+h2 {
+    color: var(--gold);
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+/* HOME */
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+}
+
+.hero h1 {
+    color: var(--gold);
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.hero h2 {
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 600px;
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.main-btn {
+    display: inline-block;
+    background: var(--gold);
+    color: black;
+    padding: 13px 28px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.main-btn:hover {
+    background: white;
+    transform: scale(1.05);
+}
+
+/* ABOUT */
+
+#about p {
+    max-width: 750px;
+    margin: auto;
+    font-size: 18px;
+}
+
+/* SKILLS */
+
+.skill {
+    max-width: 650px;
+    margin: 25px auto;
+    text-align: left;
+}
+
+.skill p {
+    margin-bottom: 10px;
+}
+
+.progress {
+    width: 100%;
+    height: 12px;
+    background: #333;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    height: 100%;
+    background: linear-gradient(90deg, #b8860b, gold);
+    border-radius: 20px;
+    animation: grow 2s ease;
+}
+
+/* PROJECTS */
+
+.project-card {
+    background: var(--card);
+    border: 1px solid var(--gold);
+    border-radius: 22px;
+    padding: 35px 25px;
+    max-width: 500px;
+    margin: 30px auto;
+    transition: 0.4s;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px rgba(212,175,55,0.3);
+}
+
+.project-card h3 {
+    color: var(--gold);
+    font-size: 25px;
+    margin-bottom: 18px;
+}
+
+.project-card p {
+    font-size: 18px;
+}
+
+/* SINGLE PROJECT LINK */
+
+.project-btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 13px 28px;
+    background: gold;
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.project-btn:hover {
+    background: white;
+    transform: scale(1.05);
+}
+
+/* CONTACT */
+
+#contact {
+    border-top: 2px solid gold;
+    margin-top: 40px;
+}
+
+#contact p {
+    margin-bottom: 15px;
+}
+
+.contact-links a {
+    display: inline-block;
+    margin: 10px;
+    padding: 12px 22px;
+    background: gold;
+    color: black;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+/* SOCIAL MEDIA */
+
+.social-links {
+    margin-top: 35px;
+}
+
+.social-links h3 {
+    color: gold;
+    margin-bottom: 20px;
+}
+
+.social-links a {
+    display: inline-block;
+    color: gold;
+    border: 1px solid gold;
+    padding: 9px 17px;
+    margin: 5px;
+    border-radius: 25px;
+    text-decoration: none;
+}
+
+.social-links a:hover {
+    background: gold;
+    color: black;
+}
+
+/* FOOTER */
+
+footer {
+    background: #191919;
+    border-top: 1px solid gold;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+footer span {
+    color: gold;
+}
+
+/* ANIMATIONS */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes grow {
+    from {
+        width: 0;
+    }
+}
+
+.hero {
+    animation: fadeIn 1.5s ease;
+}
+
+/* RESPONSIVE DESIGN */
+
+img {
+    max-width: 100%;
+}
+
+@media screen and (max-width: 768px) {
+
+    nav {
+        gap: 15px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero h2 {
+        font-size: 21px;
+    }
+
+    section {
+        padding: 45px 15px;
+    }
+
+    h2 {
+        font-size: 25px;
+    }
+
+    .project-card {
+        padding: 30px 20px;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+
+<!-- HOME SECTION -->
+
+<section id="home" class="hero">
+
+    <h1>WISDOM JOHN</h1>
+
+    <h2>Student Developer</h2>
+
+    <p>
+        Building my future, one line of code
+        at a time. Passionate about technology,
+        creativity and building amazing things.
+    </p>
+
+    <a href="#projects" class="main-btn">
+        Explore My Projects
+    </a>
+
+</section>
+
+
+<!-- ABOUT SECTION -->
+
+<section id="about">
+
+    <h2>ABOUT ME</h2>
+
+    <p>
+        Hello! My name is Wisdom John.
+        I am a student developer passionate
+        about technology and web development.
+
+        I enjoy learning new skills, solving
+        problems and creating beautiful
+        digital experiences.
+
+        My journey is just beginning, and
+        I am determined to become a
+        professional developer.
+    </p>
+
+</section>
+
+
+<!-- SKILLS SECTION -->
+
+<section id="skills">
+
+    <h2>MY SKILLS</h2>
+
+    <div class="skill">
+
+        <p>HTML - Beginner</p>
+
+        <div class="progress">
+            <div class="progress-bar"
+                 style="width: 60%;">
+            </div>
+        </div>
+
+    </div>
+
+    <div class="skill">
+
+        <p>CSS - Beginner</p>
+
+        <div class="progress">
+            <div class="progress-bar"
+                 style="width: 45%;">
+            </div>
+        </div>
+
+    </div>
+
+    <div class="skill">
+
+        <p>JavaScript - Beginner</p>
+
+        <div class="progress">
+            <div class="progress-bar"
+                 style="width: 20%;">
+            </div>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PROJECTS SECTION -->
+
+<section id="projects">
+
+    <h2>MY PROJECTS</h2>
+
+    <div class="project-card">
+
+        <h3>My First Website</h3>
+
+        <p>
+            My first website built while
+            learning web development.
+        </p>
+
+    </div>
+
+    <div class="project-card">
+
+        <h3>Wisdom's Interactive Website</h3>
+
+        <p>
+            A creative website showcasing
+            my coding journey.
+        </p>
+
+        <a href="https://example.com"
+           target="_blank"
+           rel="noopener noreferrer"
+           class="project-btn">
+            VIEW MY WEBSITE
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT SECTION -->
+
+<section id="contact">
+
+    <h2>CONTACT ME</h2>
+
+    <p>
+        Have a project or idea?
+        Let's connect and create something amazing.
+    </p>
+
+    <div class="contact-links">
+
+        <a href="mailto:guccipheonix@gmail.com">
+            Send Me an Email
+        </a>
+
+        <a href="https://wa.me/2348107845876"
+           target="_blank"
+           rel="noopener noreferrer">
+            Chat on WhatsApp
+        </a>
+
+    </div>
+
+    <!-- SOCIAL LINKS -->
+
+    <div class="social-links">
+
+        <h3>CONNECT WITH ME</h3>
+
+        <a href="https://instagram.com/"
+           target="_blank">
+            Instagram
+        </a>
+
+        <a href="https://facebook.com/"
+           target="_blank">
+            Facebook
+        </a>
+
+        <a href="https://linkedin.com/"
+           target="_blank">
+            LinkedIn
+        </a>
+
+        <a href="https://github.com/"
+           target="_blank">
+            GitHub
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <p>
+        © 2026 <span>Wisdom John</span>.
+        All Rights Reserved.
+    </p>
+
+    <p>
+        Built with passion and creativity.
+    </p>
+
+</footer>
+
+
+</body>
+
+</html>
