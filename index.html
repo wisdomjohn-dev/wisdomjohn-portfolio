@@ -315,7 +315,7 @@
     /* PROJECTS */
     .projects-grid {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 24px;
     }
 
@@ -700,39 +700,79 @@
       </div>
     </section>
 
-    <!-- PROJECTS -->
-    <section class="section" id="projects">
-      <div class="container reveal">
-        <h2 class="section-heading">MY PROJECTS</h2>
-        <div class="section-rule"></div>
-        <p class="section-intro">
-          A few projects from my journey into web development.
-          I will keep adding more as I learn.
+    
+<!-- PROJECTS -->
+<section class="section" id="projects">
+  <div class="container reveal">
+    <h2 class="section-heading">MY PROJECTS</h2>
+    <div class="section-rule"></div>
+
+    <p class="section-intro">
+      A collection of projects showcasing my learning journey,
+      creativity and passion for software development.
+    </p>
+
+    <div class="projects-grid">
+
+      <!-- PROJECT 01 -->
+      <article class="project-card">
+        <span class="project-number">PROJECT 01</span>
+        <h3>Wisdom John Portfolio</h3>
+
+        <p>
+          My personal developer portfolio, built using HTML,
+          CSS and JavaScript to showcase my skills, projects
+          and professional journey.
         </p>
 
-        <div class="projects-grid">
-          <article class="project-card">
-            <span class="project-number">PROJECT 01</span>
-            <h3>My First Website</h3>
-            <p>
-              My first website built while learning the foundations of
-              HTML, CSS and web development.
-            </p>
-            <a class="btn btn-outline" href="#contact">Ask About This Project</a>
-          </article>
+        <a class="btn btn-outline"
+           href="https://wisdomjohn-dev.github.io/wisdomjohn-portfolio/"
+           target="_blank" rel="noopener noreferrer">
+          View Live Website ↗
+        </a>
 
-          <article class="project-card">
-            <span class="project-number">PROJECT 02</span>
-            <h3>Wisdom's Interactive Website</h3>
-            <p>
-              A creative portfolio website showcasing my coding journey,
-              design ideas and growing development skills.
-            </p>
-            <a class="btn btn-outline" href="#contact">Ask About This Project</a>
-          </article>
-        </div>
-      </div>
-    </section>
+        <a class="contact-item"
+           href="https://github.com/wisdomjohn-dev/wisdomjohn-portfolio"
+           target="_blank" rel="noopener noreferrer">
+          View Source Code on GitHub ↗
+        </a>
+      </article>
+
+      <!-- PROJECT 02 -->
+      <article class="project-card">
+        <span class="project-number">PROJECT 02</span>
+        <h3>School Management System</h3>
+
+        <p>
+          A school administration application designed to
+          support digital school management, student records
+          and administrative workflows.
+        </p>
+
+        <span class="skill-level">
+          Web Application Project
+        </span>
+      </article>
+
+      <!-- PROJECT 03 -->
+      <article class="project-card">
+        <span class="project-number">PROJECT 03</span>
+        <h3>Student Results Portal</h3>
+
+        <p>
+          A separate school results portal designed around
+          teacher result submission and parent access to
+          student academic reports.
+        </p>
+
+        <span class="skill-level">
+          Web Application Project
+        </span>
+      </article>
+
+    </div>
+  </div>
+</section>
 
     <!-- CONTACT -->
     <section class="section" id="contact">
